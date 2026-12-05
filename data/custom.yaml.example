@@ -1,0 +1,7 @@
+# Example custom dataset configuration for YOLOv6.
+# Replace paths and class names with your own dataset.
+train: /datasets/myset/images/train
+val: /datasets/myset/images/valid
+is_coco: False
+nc: 4
+names: ['animal', 'plant', 'rov', 'trash']
